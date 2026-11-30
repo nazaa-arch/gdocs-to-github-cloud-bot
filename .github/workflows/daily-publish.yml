@@ -1,0 +1,53 @@
+name: Daily Google Docs to GitHub Repos
+
+on:
+  schedule:
+    # 14:00 UTC = 21:00 WIB (Asia/Jakarta) setiap hari
+    - cron: "0 14 * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Simulasi saja tanpa membuat repo GitHub (true/false)"
+        required: false
+        default: "false"
+        type: boolean
+
+permissions:
+  contents: write
+
+jobs:
+  publish-new-ideas:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout orchestrator repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run daily Google Docs to GitHub publisher
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GH_TOKEN: ${{ secrets.GH_PAT }}
+          GITHUB_OWNER: ${{ github.repository_owner }}
+          GOOGLE_DOC_ID: ${{ vars.GOOGLE_DOC_ID || '1Mg7pZ6mxJUeQF5dxGQZv52dW2Adpb_ovn9rGIC15ppQ' }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-4-hydrogen' }}
+          DRY_RUN: ${{ inputs.dry_run || 'false' }}
+        run: python -m src.run_daily
+
+      - name: Commit updated published_ideas.json
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if ! git diff --quiet published_ideas.json; then
+            git add published_ideas.json
+            git commit -m "chore: update published_ideas.json [skip ci]"
+            git push
+          else
+            echo "No changes to published_ideas.json"
+          fi

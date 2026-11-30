@@ -1,0 +1,36 @@
+{
+  "doc_id": "1Mg7pZ6mxJUeQF5dxGQZv52dW2Adpb_ovn9rGIC15ppQ",
+  "last_checked_update": "Senin, 30 November 2026",
+  "published": [
+    {
+      "update_date": "Senin, 30 November 2026",
+      "idea_title": "Agent Skill / MCP Kepatuhan UU PDP & API Lokal",
+      "repo_name": "uupdp-mcp-skill",
+      "url": "https://github.com/nazaa-arch/uupdp-mcp-skill"
+    },
+    {
+      "update_date": "Senin, 30 November 2026",
+      "idea_title": "Pre-Commit Guard untuk AI-Generated Code",
+      "repo_name": "ai-precommit-guard",
+      "url": "https://github.com/nazaa-arch/ai-precommit-guard"
+    },
+    {
+      "update_date": "Senin, 30 November 2026",
+      "idea_title": "Riset & Ringkasan Konten Lokal Berbasis MCP",
+      "repo_name": "local-research-mcp",
+      "url": "https://github.com/nazaa-arch/local-research-mcp"
+    },
+    {
+      "update_date": "Senin, 30 November 2026",
+      "idea_title": "Observability & Evaluasi Agen di Produksi",
+      "repo_name": "agent-obs-guard",
+      "url": "https://github.com/nazaa-arch/agent-obs-guard"
+    },
+    {
+      "update_date": "Senin, 30 November 2026",
+      "idea_title": "Knowledge & Scraping Pipeline Terstruktur",
+      "repo_name": "rag-knowledge-graph-pipeline",
+      "url": "https://github.com/nazaa-arch/rag-knowledge-graph-pipeline"
+    }
+  ]
+}
