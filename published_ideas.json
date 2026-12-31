@@ -1,6 +1,6 @@
 {
   "doc_id": "1Mg7pZ6mxJUeQF5dxGQZv52dW2Adpb_ovn9rGIC15ppQ",
-  "last_checked_update": "Senin, 30 November 2026",
+  "last_checked_update": "Senin, 28 Desember 2026 (19.05 WIB)",
   "published": [
     {
       "update_date": "Senin, 30 November 2026",
@@ -31,6 +31,630 @@
       "idea_title": "Knowledge & Scraping Pipeline Terstruktur",
       "repo_name": "rag-knowledge-graph-pipeline",
       "url": "https://github.com/nazaa-arch/rag-knowledge-graph-pipeline"
+    },
+    {
+      "update_date": "Senin, 30 November 2026 (19.20 WIB)",
+      "idea_title": "NotebookLM-to-Markdown & Knowledge Sync MCP Server",
+      "repo_name": "notebooklm-markdown-sync-mcp",
+      "url": "https://github.com/nazaa-arch/notebooklm-markdown-sync-mcp"
+    },
+    {
+      "update_date": "Senin, 30 November 2026 (19.20 WIB)",
+      "idea_title": "PII & UU PDP Scanner CLI untuk Dataset/Prompt AI",
+      "repo_name": "uupdp-dataset-prompt-scanner",
+      "url": "https://github.com/nazaa-arch/uupdp-dataset-prompt-scanner"
+    },
+    {
+      "update_date": "Senin, 30 November 2026 (19.20 WIB)",
+      "idea_title": "Portfolio Proof-of-Work Builder untuk Developer AI",
+      "repo_name": "ai-proof-of-work-portfolio",
+      "url": "https://github.com/nazaa-arch/ai-proof-of-work-portfolio"
+    },
+    {
+      "update_date": "Senin, 30 November 2026 (19.20 WIB)",
+      "idea_title": "Stateless MCP & Agent Skills Gateway (Anti-Tool-Bloat)",
+      "repo_name": "stateless-mcp-skills-gateway",
+      "url": "https://github.com/nazaa-arch/stateless-mcp-skills-gateway"
+    },
+    {
+      "update_date": "Senin, 30 November 2026 (19.20 WIB)",
+      "idea_title": "AI Phishing & Deepfake Triage Assistant untuk UMKM",
+      "repo_name": "umkm-phishing-deepfake-triage",
+      "url": "https://github.com/nazaa-arch/umkm-phishing-deepfake-triage"
+    },
+    {
+      "update_date": "Selasa, 1 Desember 2026 (19.20 WIB)",
+      "idea_title": "DPIA-AI-Checklist CLI & Generator",
+      "repo_name": "dpia-ai-checklist-cli",
+      "url": "https://github.com/nazaa-arch/dpia-ai-checklist-cli"
+    },
+    {
+      "update_date": "Selasa, 1 Desember 2026 (19.20 WIB)",
+      "idea_title": "Gemini 3.5 Flash-Lite Migration & Benchmark Tool",
+      "repo_name": "gemini-flash-lite-migrator",
+      "url": "https://github.com/nazaa-arch/gemini-flash-lite-migrator"
+    },
+    {
+      "update_date": "Selasa, 1 Desember 2026 (19.20 WIB)",
+      "idea_title": "Voice & Chatbot Agent Starter Kit",
+      "repo_name": "voice-chatbot-agent-kit",
+      "url": "https://github.com/nazaa-arch/voice-chatbot-agent-kit"
+    },
+    {
+      "update_date": "Selasa, 1 Desember 2026 (19.20 WIB)",
+      "idea_title": "PDP 3×24h Incident & DSR Tracker",
+      "repo_name": "pdp-3x24h-incident-dsr-tracker",
+      "url": "https://github.com/nazaa-arch/pdp-3x24h-incident-dsr-tracker"
+    },
+    {
+      "update_date": "Rabu, 2 Desember 2026 (19.07 WIB)",
+      "idea_title": "PR & Docs Polish Agent Skill",
+      "repo_name": "pr-docs-polish-agent-skill",
+      "url": "https://github.com/nazaa-arch/pr-docs-polish-agent-skill"
+    },
+    {
+      "update_date": "Rabu, 2 Desember 2026 (19.07 WIB)",
+      "idea_title": "Synthetic Content & Metadata Compliance CLI",
+      "repo_name": "synthetic-content-compliance-cli",
+      "url": "https://github.com/nazaa-arch/synthetic-content-compliance-cli"
+    },
+    {
+      "update_date": "Rabu, 2 Desember 2026 (19.07 WIB)",
+      "idea_title": "LLM Inference Latency & Cost Benchmark CLI",
+      "repo_name": "llm-inference-benchmark-cli",
+      "url": "https://github.com/nazaa-arch/llm-inference-benchmark-cli"
+    },
+    {
+      "update_date": "Rabu, 2 Desember 2026 (19.07 WIB)",
+      "idea_title": "Agentic SRE Alert Triage & Postmortem Copilot",
+      "repo_name": "agentic-sre-postmortem-copilot",
+      "url": "https://github.com/nazaa-arch/agentic-sre-postmortem-copilot"
+    },
+    {
+      "update_date": "Rabu, 2 Desember 2026 (19.07 WIB)",
+      "idea_title": "Agentic Threat & Anomaly Simulator untuk API",
+      "repo_name": "agentic-api-threat-simulator",
+      "url": "https://github.com/nazaa-arch/agentic-api-threat-simulator"
+    },
+    {
+      "update_date": "Kamis, 3 Desember 2026 (19.23 WIB)",
+      "idea_title": "WhatsApp & Calendar AI Agent Orchestrator Starter",
+      "repo_name": "whatsapp-calendar-agent-orchestrator",
+      "url": "https://github.com/nazaa-arch/whatsapp-calendar-agent-orchestrator"
+    },
+    {
+      "update_date": "Kamis, 3 Desember 2026 (19.23 WIB)",
+      "idea_title": "AI Credit-Scoring & Bias Audit CLI (OJK/BI Ready)",
+      "repo_name": "ojk-bi-credit-bias-audit-cli",
+      "url": "https://github.com/nazaa-arch/ojk-bi-credit-bias-audit-cli"
+    },
+    {
+      "update_date": "Kamis, 3 Desember 2026 (19.23 WIB)",
+      "idea_title": "Multi-Agent Literature & Patent Review Pipeline",
+      "repo_name": "multi-agent-slr-patent-pipeline",
+      "url": "https://github.com/nazaa-arch/multi-agent-slr-patent-pipeline"
+    },
+    {
+      "update_date": "Kamis, 3 Desember 2026 (19.23 WIB)",
+      "idea_title": "Enterprise ITSM & Helpdesk Agent Kit",
+      "repo_name": "enterprise-itsm-helpdesk-agent-kit",
+      "url": "https://github.com/nazaa-arch/enterprise-itsm-helpdesk-agent-kit"
+    },
+    {
+      "update_date": "Kamis, 3 Desember 2026 (19.23 WIB)",
+      "idea_title": "Green-Tech & Carbon Telemetry Dashboard",
+      "repo_name": "greentech-carbon-telemetry-dashboard",
+      "url": "https://github.com/nazaa-arch/greentech-carbon-telemetry-dashboard"
+    },
+    {
+      "update_date": "Jumat, 4 Desember 2026 (19.12 WIB)",
+      "idea_title": "MCP Server Honeypot & Auth-Guard Middleware",
+      "repo_name": "mcp-honeypot-auth-guard",
+      "url": "https://github.com/nazaa-arch/mcp-honeypot-auth-guard"
+    },
+    {
+      "update_date": "Jumat, 4 Desember 2026 (19.12 WIB)",
+      "idea_title": "Self-Hosted Open-Model Coding Cost Router",
+      "repo_name": "open-model-coding-cost-router",
+      "url": "https://github.com/nazaa-arch/open-model-coding-cost-router"
+    },
+    {
+      "update_date": "Jumat, 4 Desember 2026 (19.12 WIB)",
+      "idea_title": "n8n + FastAPI AI Agent Workflow Templates",
+      "repo_name": "n8n-fastapi-ai-agent-templates",
+      "url": "https://github.com/nazaa-arch/n8n-fastapi-ai-agent-templates"
+    },
+    {
+      "update_date": "Jumat, 4 Desember 2026 (19.12 WIB)",
+      "idea_title": "Chrome DevTools MCP E2E Visual Regression Agent",
+      "repo_name": "chrome-devtools-mcp-qa-agent",
+      "url": "https://github.com/nazaa-arch/chrome-devtools-mcp-qa-agent"
+    },
+    {
+      "update_date": "Jumat, 4 Desember 2026 (19.12 WIB)",
+      "idea_title": "e-KYC & Fintech AI Compliance Sandbox (UU P2SK)",
+      "repo_name": "ekyc-fintech-p2sk-compliance-sandbox",
+      "url": "https://github.com/nazaa-arch/ekyc-fintech-p2sk-compliance-sandbox"
+    },
+    {
+      "update_date": "Sabtu, 5 Desember 2026 (19.50 WIB)",
+      "idea_title": "Dead Feature-Flag & Stale Code Cleaner MCP",
+      "repo_name": "dead-feature-flag-cleaner-mcp",
+      "url": "https://github.com/nazaa-arch/dead-feature-flag-cleaner-mcp"
+    },
+    {
+      "update_date": "Sabtu, 5 Desember 2026 (19.50 WIB)",
+      "idea_title": "TypeScript & Next.js Agent Skills Pack",
+      "repo_name": "nextjs-ts-agent-skills-pack",
+      "url": "https://github.com/nazaa-arch/nextjs-ts-agent-skills-pack"
+    },
+    {
+      "update_date": "Sabtu, 5 Desember 2026 (19.50 WIB)",
+      "idea_title": "OWASP Agentic AI Security Audit CLI",
+      "repo_name": "owasp-agentic-ai-audit-cli",
+      "url": "https://github.com/nazaa-arch/owasp-agentic-ai-audit-cli"
+    },
+    {
+      "update_date": "Sabtu, 5 Desember 2026 (19.50 WIB)",
+      "idea_title": "Agent-Ready Design System & UI Quality Evaluator",
+      "repo_name": "agent-ui-quality-evaluator",
+      "url": "https://github.com/nazaa-arch/agent-ui-quality-evaluator"
+    },
+    {
+      "update_date": "Sabtu, 5 Desember 2026 (19.50 WIB)",
+      "idea_title": "Agritech & Aquaculture IoT-AI Copilot",
+      "repo_name": "agritech-aquaculture-iot-copilot",
+      "url": "https://github.com/nazaa-arch/agritech-aquaculture-iot-copilot"
+    },
+    {
+      "update_date": "Minggu, 6 Desember 2026 (19.35 WIB)",
+      "idea_title": "DESIGN.md Generator & Tailwind Token Extractor",
+      "repo_name": "design-md-token-extractor",
+      "url": "https://github.com/nazaa-arch/design-md-token-extractor"
+    },
+    {
+      "update_date": "Minggu, 6 Desember 2026 (19.35 WIB)",
+      "idea_title": "OpenUI Dynamic Dashboard Kit",
+      "repo_name": "openui-dynamic-dashboard-kit",
+      "url": "https://github.com/nazaa-arch/openui-dynamic-dashboard-kit"
+    },
+    {
+      "update_date": "Minggu, 6 Desember 2026 (19.35 WIB)",
+      "idea_title": "Agentic Guardrails & Egress Policy Checker",
+      "repo_name": "agentic-guardrails-egress-checker",
+      "url": "https://github.com/nazaa-arch/agentic-guardrails-egress-checker"
+    },
+    {
+      "update_date": "Minggu, 6 Desember 2026 (19.35 WIB)",
+      "idea_title": "AI ROI & Decision-Workflow Readiness Tracker",
+      "repo_name": "ai-roi-decision-tracker",
+      "url": "https://github.com/nazaa-arch/ai-roi-decision-tracker"
+    },
+    {
+      "update_date": "Minggu, 6 Desember 2026 (19.35 WIB)",
+      "idea_title": "Prompt-Injection Red-Teaming & Sanitizer Proxy",
+      "repo_name": "prompt-injection-redteam-proxy",
+      "url": "https://github.com/nazaa-arch/prompt-injection-redteam-proxy"
+    },
+    {
+      "update_date": "Senin, 7 Desember 2026 (19.05 WIB)",
+      "idea_title": "Private LLM + Local RAG Starter Kit (Ollama / Unsloth)",
+      "repo_name": "private-llm-local-rag-starter",
+      "url": "https://github.com/nazaa-arch/private-llm-local-rag-starter"
+    },
+    {
+      "update_date": "Senin, 7 Desember 2026 (19.05 WIB)",
+      "idea_title": "Agent-Friendly Repo Structure Linter",
+      "repo_name": "agent-friendly-repo-linter",
+      "url": "https://github.com/nazaa-arch/agent-friendly-repo-linter"
+    },
+    {
+      "update_date": "Senin, 7 Desember 2026 (19.05 WIB)",
+      "idea_title": "Patent & JDIH Regulation MCP Connector",
+      "repo_name": "patent-jdih-regulation-mcp",
+      "url": "https://github.com/nazaa-arch/patent-jdih-regulation-mcp"
+    },
+    {
+      "update_date": "Senin, 7 Desember 2026 (19.05 WIB)",
+      "idea_title": "AI App Export & Anti-Lock-In Migration CLI",
+      "repo_name": "ai-app-export-migration-cli",
+      "url": "https://github.com/nazaa-arch/ai-app-export-migration-cli"
+    },
+    {
+      "update_date": "Senin, 7 Desember 2026 (19.05 WIB)",
+      "idea_title": "ICM Workspace Architect Skill & Context Planner",
+      "repo_name": "icm-workspace-architect-skill",
+      "url": "https://github.com/nazaa-arch/icm-workspace-architect-skill"
+    },
+    {
+      "update_date": "Selasa, 8 Desember 2026 (19.12 WIB)",
+      "idea_title": "Interoperable Context Pack Exporter (AGENTS.md + MCP + Skills)",
+      "repo_name": "interoperable-context-pack-exporter",
+      "url": "https://github.com/nazaa-arch/interoperable-context-pack-exporter"
+    },
+    {
+      "update_date": "Selasa, 8 Desember 2026 (19.12 WIB)",
+      "idea_title": "Remote AI & Tech Job Aggregator + Skill-Match Scorer",
+      "repo_name": "remote-ai-job-skill-matcher",
+      "url": "https://github.com/nazaa-arch/remote-ai-job-skill-matcher"
+    },
+    {
+      "update_date": "Selasa, 8 Desember 2026 (19.12 WIB)",
+      "idea_title": "RUU KKS & UU PDP Cyber-Readiness Self-Audit CLI",
+      "repo_name": "ruu-kks-uupdp-cyber-audit-cli",
+      "url": "https://github.com/nazaa-arch/ruu-kks-uupdp-cyber-audit-cli"
+    },
+    {
+      "update_date": "Selasa, 8 Desember 2026 (19.12 WIB)",
+      "idea_title": "Cross-Agent Context Sync Hub (MCP + Notion/Git)",
+      "repo_name": "cross-agent-context-sync-hub",
+      "url": "https://github.com/nazaa-arch/cross-agent-context-sync-hub"
+    },
+    {
+      "update_date": "Selasa, 8 Desember 2026 (19.12 WIB)",
+      "idea_title": "University-to-Industry Research & Patent Matchmaker",
+      "repo_name": "univ-industry-patent-matchmaker",
+      "url": "https://github.com/nazaa-arch/univ-industry-patent-matchmaker"
+    },
+    {
+      "update_date": "Rabu, 9 Desember 2026 (19.38 WIB)",
+      "idea_title": "MCP Workload Identity & Scoped OAuth Middleware (WAG-Ready)",
+      "repo_name": "mcp-workload-identity-oauth",
+      "url": "https://github.com/nazaa-arch/mcp-workload-identity-oauth"
+    },
+    {
+      "update_date": "Rabu, 9 Desember 2026 (19.38 WIB)",
+      "idea_title": "Indonesian Site Adapters untuk OpenCLI / Browser-MCP",
+      "repo_name": "indonesian-opencli-site-adapters",
+      "url": "https://github.com/nazaa-arch/indonesian-opencli-site-adapters"
+    },
+    {
+      "update_date": "Rabu, 9 Desember 2026 (19.38 WIB)",
+      "idea_title": "Autonomous AI Decision-Log & UU PDP Opt-Out Kit",
+      "repo_name": "autonomous-ai-decision-optout-kit",
+      "url": "https://github.com/nazaa-arch/autonomous-ai-decision-optout-kit"
+    },
+    {
+      "update_date": "Rabu, 9 Desember 2026 (19.38 WIB)",
+      "idea_title": "MCP Revision-Diff & Regression Context Server",
+      "repo_name": "mcp-revision-diff-context-server",
+      "url": "https://github.com/nazaa-arch/mcp-revision-diff-context-server"
+    },
+    {
+      "update_date": "Rabu, 9 Desember 2026 (19.38 WIB)",
+      "idea_title": "AI Compute & GPU Queue Telemetry Dashboard",
+      "repo_name": "ai-compute-gpu-queue-telemetry",
+      "url": "https://github.com/nazaa-arch/ai-compute-gpu-queue-telemetry"
+    },
+    {
+      "update_date": "Kamis, 10 Desember 2026 (19.05 WIB)",
+      "idea_title": "Teacher & Lesson-Plan AI Copilot (EdTech Indonesia)",
+      "repo_name": "teacher-lesson-plan-ai-copilot",
+      "url": "https://github.com/nazaa-arch/teacher-lesson-plan-ai-copilot"
+    },
+    {
+      "update_date": "Kamis, 10 Desember 2026 (19.05 WIB)",
+      "idea_title": "Local Hybrid GPU+RAM+SSD Inference Wrapper & Router",
+      "repo_name": "local-hybrid-gpu-ram-ssd-router",
+      "url": "https://github.com/nazaa-arch/local-hybrid-gpu-ram-ssd-router"
+    },
+    {
+      "update_date": "Kamis, 10 Desember 2026 (19.05 WIB)",
+      "idea_title": "AI Content Watermark & Provenance Labeler",
+      "repo_name": "ai-content-watermark-labeler",
+      "url": "https://github.com/nazaa-arch/ai-content-watermark-labeler"
+    },
+    {
+      "update_date": "Kamis, 10 Desember 2026 (19.05 WIB)",
+      "idea_title": "Elasticsearch Hybrid RAG & Agent Memory MCP Server",
+      "repo_name": "elasticsearch-hybrid-rag-mcp",
+      "url": "https://github.com/nazaa-arch/elasticsearch-hybrid-rag-mcp"
+    },
+    {
+      "update_date": "Kamis, 10 Desember 2026 (19.05 WIB)",
+      "idea_title": "Model Provenance & Checksum Audit Client",
+      "repo_name": "model-provenance-checksum-audit",
+      "url": "https://github.com/nazaa-arch/model-provenance-checksum-audit"
+    },
+    {
+      "update_date": "Jumat, 11 Desember 2026 (19.47 WIB)",
+      "idea_title": "Read-Only Postgres & Cloud MCP Guardrail Wrapper",
+      "repo_name": "readonly-postgres-cloud-mcp-guard",
+      "url": "https://github.com/nazaa-arch/readonly-postgres-cloud-mcp-guard"
+    },
+    {
+      "update_date": "Jumat, 11 Desember 2026 (19.47 WIB)",
+      "idea_title": "Content Licensing & Attribution Tracker untuk RAG/AI",
+      "repo_name": "rag-content-licensing-tracker",
+      "url": "https://github.com/nazaa-arch/rag-content-licensing-tracker"
+    },
+    {
+      "update_date": "Jumat, 11 Desember 2026 (19.47 WIB)",
+      "idea_title": "Multi-Model Fallback Router (Claude / Gemini / Local LLM)",
+      "repo_name": "multi-model-fallback-router",
+      "url": "https://github.com/nazaa-arch/multi-model-fallback-router"
+    },
+    {
+      "update_date": "Jumat, 11 Desember 2026 (19.47 WIB)",
+      "idea_title": "Enterprise Data-Quality & Context Readiness Profiler",
+      "repo_name": "enterprise-data-context-profiler",
+      "url": "https://github.com/nazaa-arch/enterprise-data-context-profiler"
+    },
+    {
+      "update_date": "Jumat, 11 Desember 2026 (19.47 WIB)",
+      "idea_title": "AI Trainer & Agent Evaluation Micro-Task Portal",
+      "repo_name": "ai-trainer-eval-microtask-portal",
+      "url": "https://github.com/nazaa-arch/ai-trainer-eval-microtask-portal"
+    },
+    {
+      "update_date": "Sabtu, 12 Desember 2026 (19.10 WIB)",
+      "idea_title": "Third-Party MCP Server Inventory & Risk Scanner",
+      "repo_name": "third-party-mcp-risk-scanner",
+      "url": "https://github.com/nazaa-arch/third-party-mcp-risk-scanner"
+    },
+    {
+      "update_date": "Sabtu, 12 Desember 2026 (19.10 WIB)",
+      "idea_title": "AI-Generated Code Pre-Merge Security Scanner",
+      "repo_name": "ai-code-premerge-security-scanner",
+      "url": "https://github.com/nazaa-arch/ai-code-premerge-security-scanner"
+    },
+    {
+      "update_date": "Sabtu, 12 Desember 2026 (19.10 WIB)",
+      "idea_title": "OAuth 2.1 + PKCE MCP Auth Starter Template",
+      "repo_name": "oauth21-pkce-mcp-auth-starter",
+      "url": "https://github.com/nazaa-arch/oauth21-pkce-mcp-auth-starter"
+    },
+    {
+      "update_date": "Sabtu, 12 Desember 2026 (19.10 WIB)",
+      "idea_title": "MCP + A2A Unified Agent Governance Portal",
+      "repo_name": "mcp-a2a-agent-governance-portal",
+      "url": "https://github.com/nazaa-arch/mcp-a2a-agent-governance-portal"
+    },
+    {
+      "update_date": "Sabtu, 12 Desember 2026 (19.10 WIB)",
+      "idea_title": "Climate Tech Carbon & Supply-Chain ESG Telemetry",
+      "repo_name": "climate-tech-esg-carbon-telemetry",
+      "url": "https://github.com/nazaa-arch/climate-tech-esg-carbon-telemetry"
+    },
+    {
+      "update_date": "Minggu, 13 Desember 2026 (19.22 WIB)",
+      "idea_title": "SQLite FTS5 Context-Compression MCP Plugin",
+      "repo_name": "sqlite-fts5-context-compression-mcp",
+      "url": "https://github.com/nazaa-arch/sqlite-fts5-context-compression-mcp"
+    },
+    {
+      "update_date": "Minggu, 13 Desember 2026 (19.22 WIB)",
+      "idea_title": "Shadow-Agent Policy & Audit Gateway (Runlayer-Lite)",
+      "repo_name": "shadow-agent-policy-audit-gateway",
+      "url": "https://github.com/nazaa-arch/shadow-agent-policy-audit-gateway"
+    },
+    {
+      "update_date": "Minggu, 13 Desember 2026 (19.22 WIB)",
+      "idea_title": "F&B / SME Recipe & Visual Standardization AI Tool",
+      "repo_name": "fnb-sme-recipe-visual-ai-tool",
+      "url": "https://github.com/nazaa-arch/fnb-sme-recipe-visual-ai-tool"
+    },
+    {
+      "update_date": "Minggu, 13 Desember 2026 (19.22 WIB)",
+      "idea_title": "Infra & Cloud Security Drift-Tracker MCP (ala AWS SA3)",
+      "repo_name": "infra-cloud-security-drift-mcp",
+      "url": "https://github.com/nazaa-arch/infra-cloud-security-drift-mcp"
+    },
+    {
+      "update_date": "Minggu, 13 Desember 2026 (19.22 WIB)",
+      "idea_title": "Logistics & Fleet Telemetry AI Copilot",
+      "repo_name": "logistics-fleet-telemetry-copilot",
+      "url": "https://github.com/nazaa-arch/logistics-fleet-telemetry-copilot"
+    },
+    {
+      "update_date": "Senin, 14 Desember 2026 (19.17 WIB)",
+      "idea_title": "Omnichannel AI Agent Channel Adapter (Web / Telegram / RCS)",
+      "repo_name": "omnichannel-ai-agent-adapter",
+      "url": "https://github.com/nazaa-arch/omnichannel-ai-agent-adapter"
+    },
+    {
+      "update_date": "Senin, 14 Desember 2026 (19.17 WIB)",
+      "idea_title": "MCP Identity & Permission Conformance Test Suite",
+      "repo_name": "mcp-identity-permission-conformance",
+      "url": "https://github.com/nazaa-arch/mcp-identity-permission-conformance"
+    },
+    {
+      "update_date": "Senin, 14 Desember 2026 (19.17 WIB)",
+      "idea_title": "AI Agent Near-Miss & Circuit-Breaker Logger",
+      "repo_name": "ai-agent-nearmiss-circuit-breaker",
+      "url": "https://github.com/nazaa-arch/ai-agent-nearmiss-circuit-breaker"
+    },
+    {
+      "update_date": "Senin, 14 Desember 2026 (19.17 WIB)",
+      "idea_title": "SaaS + Robotics/IoT Edge Telemetry & AI Agent Portal",
+      "repo_name": "robotics-iot-edge-telemetry-portal",
+      "url": "https://github.com/nazaa-arch/robotics-iot-edge-telemetry-portal"
+    },
+    {
+      "update_date": "Senin, 14 Desember 2026 (19.17 WIB)",
+      "idea_title": "Multi-Vendor OIDC-for-Agents Identity Broker",
+      "repo_name": "multi-vendor-oidc-agent-broker",
+      "url": "https://github.com/nazaa-arch/multi-vendor-oidc-agent-broker"
+    },
+    {
+      "update_date": "Selasa, 15 Desember 2026 (19.18 WIB)",
+      "idea_title": "HTML-to-Video Agentic Report Generator (HyperFrames)",
+      "repo_name": "html-to-video-agentic-report",
+      "url": "https://github.com/nazaa-arch/html-to-video-agentic-report"
+    },
+    {
+      "update_date": "Selasa, 15 Desember 2026 (19.18 WIB)",
+      "idea_title": "Agent Disk & Log Thrashing Guard CLI",
+      "repo_name": "agent-disk-log-thrashing-guard",
+      "url": "https://github.com/nazaa-arch/agent-disk-log-thrashing-guard"
+    },
+    {
+      "update_date": "Selasa, 15 Desember 2026 (19.18 WIB)",
+      "idea_title": "PP 33/2026 Cross-Border Data & Processor Mapper",
+      "repo_name": "pp33-2026-crossborder-data-mapper",
+      "url": "https://github.com/nazaa-arch/pp33-2026-crossborder-data-mapper"
+    },
+    {
+      "update_date": "Selasa, 15 Desember 2026 (19.18 WIB)",
+      "idea_title": "Vendor-Neutral Prompt & Context Vault (Git + MCP)",
+      "repo_name": "vendor-neutral-prompt-context-vault",
+      "url": "https://github.com/nazaa-arch/vendor-neutral-prompt-context-vault"
+    },
+    {
+      "update_date": "Selasa, 15 Desember 2026 (19.18 WIB)",
+      "idea_title": "Indonesian Customer Sentiment & Brand Perception Pipeline",
+      "repo_name": "indonesian-sentiment-brand-pipeline",
+      "url": "https://github.com/nazaa-arch/indonesian-sentiment-brand-pipeline"
+    },
+    {
+      "update_date": "Rabu, 16 Desember 2026 (19.21 WIB)",
+      "idea_title": "Gemini Decision 2 Scoring & Routing Microservice",
+      "repo_name": "gemini-decision2-scoring-router",
+      "url": "https://github.com/nazaa-arch/gemini-decision2-scoring-router"
+    },
+    {
+      "update_date": "Rabu, 16 Desember 2026 (19.21 WIB)",
+      "idea_title": "Multi-Agent PR Merge & Team Telemetry Tracker",
+      "repo_name": "multi-agent-pr-merge-telemetry",
+      "url": "https://github.com/nazaa-arch/multi-agent-pr-merge-telemetry"
+    },
+    {
+      "update_date": "Rabu, 16 Desember 2026 (19.21 WIB)",
+      "idea_title": "PP 33/2026 30-Day Countdown Compliance Checklist",
+      "repo_name": "pp33-2026-countdown-compliance-kit",
+      "url": "https://github.com/nazaa-arch/pp33-2026-countdown-compliance-kit"
+    },
+    {
+      "update_date": "Rabu, 16 Desember 2026 (19.21 WIB)",
+      "idea_title": "Logistics Shipment-Exception & SCOR AI Copilot",
+      "repo_name": "logistics-shipment-scor-copilot",
+      "url": "https://github.com/nazaa-arch/logistics-shipment-scor-copilot"
+    },
+    {
+      "update_date": "Rabu, 16 Desember 2026 (19.21 WIB)",
+      "idea_title": "Indonesian & Regional-Language LLM Eval Suite",
+      "repo_name": "indonesian-regional-llm-eval-suite",
+      "url": "https://github.com/nazaa-arch/indonesian-regional-llm-eval-suite"
+    },
+    {
+      "update_date": "Kamis, 17 Desember 2026 (19.43 WIB)",
+      "idea_title": "Indonesian Transit & Route-Search MCP Server",
+      "repo_name": "indonesian-transit-route-mcp",
+      "url": "https://github.com/nazaa-arch/indonesian-transit-route-mcp"
+    },
+    {
+      "update_date": "Kamis, 17 Desember 2026 (19.43 WIB)",
+      "idea_title": "Minimalist-Diff Coding Agent Skill (`ponytail`-style)",
+      "repo_name": "minimalist-diff-agent-skill",
+      "url": "https://github.com/nazaa-arch/minimalist-diff-agent-skill"
+    },
+    {
+      "update_date": "Kamis, 17 Desember 2026 (19.43 WIB)",
+      "idea_title": "Prompt-Level Model Router CLI (`weave-os/router`-lite)",
+      "repo_name": "prompt-level-model-router-cli",
+      "url": "https://github.com/nazaa-arch/prompt-level-model-router-cli"
+    },
+    {
+      "update_date": "Kamis, 17 Desember 2026 (19.43 WIB)",
+      "idea_title": "Disaster-Resilience & Regional Startup Telemetry Hub",
+      "repo_name": "disaster-resilience-telemetry-hub",
+      "url": "https://github.com/nazaa-arch/disaster-resilience-telemetry-hub"
+    },
+    {
+      "update_date": "Kamis, 17 Desember 2026 (19.43 WIB)",
+      "idea_title": "Persistent Learning Agent Memory Engine (`hindsight`-style)",
+      "repo_name": "persistent-learning-agent-memory",
+      "url": "https://github.com/nazaa-arch/persistent-learning-agent-memory"
+    },
+    {
+      "update_date": "Jumat, 18 Desember 2026 (19.55 WIB)",
+      "idea_title": "Gemini Skills + Auto-Prompt Refiner CLI/MCP",
+      "repo_name": "gemini-skills-auto-prompt-refiner",
+      "url": "https://github.com/nazaa-arch/gemini-skills-auto-prompt-refiner"
+    },
+    {
+      "update_date": "Jumat, 18 Desember 2026 (19.55 WIB)",
+      "idea_title": "Geospatial / OpenStreetMap MCP Server",
+      "repo_name": "geospatial-osm-mcp-server",
+      "url": "https://github.com/nazaa-arch/geospatial-osm-mcp-server"
+    },
+    {
+      "update_date": "Jumat, 18 Desember 2026 (19.55 WIB)",
+      "idea_title": "Trivy-for-Agents Container & MCP Security Gate",
+      "repo_name": "trivy-agents-mcp-security-gate",
+      "url": "https://github.com/nazaa-arch/trivy-agents-mcp-security-gate"
+    },
+    {
+      "update_date": "Jumat, 18 Desember 2026 (19.55 WIB)",
+      "idea_title": "Context Engineering Evaluation & Benchmark Suite",
+      "repo_name": "context-engineering-eval-suite",
+      "url": "https://github.com/nazaa-arch/context-engineering-eval-suite"
+    },
+    {
+      "update_date": "Jumat, 18 Desember 2026 (19.55 WIB)",
+      "idea_title": "Indonesian AI Voice-Agent & Call Summary Gateway",
+      "repo_name": "indonesian-ai-voice-call-gateway",
+      "url": "https://github.com/nazaa-arch/indonesian-ai-voice-call-gateway"
+    },
+    {
+      "update_date": "Sabtu, 19 Desember 2026 (19.14 WIB)",
+      "idea_title": "Local-First Private Meeting AI Notepad (`anarlog`-lite)",
+      "repo_name": "local-meeting-ai-notepad",
+      "url": "https://github.com/nazaa-arch/local-meeting-ai-notepad"
+    },
+    {
+      "update_date": "Sabtu, 19 Desember 2026 (19.14 WIB)",
+      "idea_title": "MCP Provenance-Tagged Data Product Wrapper",
+      "repo_name": "mcp-provenance-data-wrapper",
+      "url": "https://github.com/nazaa-arch/mcp-provenance-data-wrapper"
+    },
+    {
+      "update_date": "Sabtu, 19 Desember 2026 (19.14 WIB)",
+      "idea_title": "Groundedness & Citation CI/CD Eval Action",
+      "repo_name": "groundedness-citation-eval-action",
+      "url": "https://github.com/nazaa-arch/groundedness-citation-eval-action"
+    },
+    {
+      "update_date": "Sabtu, 19 Desember 2026 (19.14 WIB)",
+      "idea_title": "UMKM Cyber & PDP Readiness Kit (DigiTameng-style)",
+      "repo_name": "umkm-cyber-pdp-readiness-kit",
+      "url": "https://github.com/nazaa-arch/umkm-cyber-pdp-readiness-kit"
+    },
+    {
+      "update_date": "Sabtu, 19 Desember 2026 (19.14 WIB)",
+      "idea_title": "Indonesian AI Policy & Roadmap Tracker (2026–2029)",
+      "repo_name": "indonesian-ai-policy-tracker",
+      "url": "https://github.com/nazaa-arch/indonesian-ai-policy-tracker"
+    },
+    {
+      "update_date": "Senin, 28 Desember 2026 (19.05 WIB)",
+      "idea_title": "DLP Prompt-Sanitizer Proxy (ISO 27001 A.8.12 Lite)",
+      "repo_name": "dlp-prompt-sanitizer-proxy",
+      "url": "https://github.com/nazaa-arch/dlp-prompt-sanitizer-proxy"
+    },
+    {
+      "update_date": "Senin, 28 Desember 2026 (19.05 WIB)",
+      "idea_title": "Hybrid Deterministic + LLM PR Code Reviewer",
+      "repo_name": "hybrid-deterministic-llm-pr-reviewer",
+      "url": "https://github.com/nazaa-arch/hybrid-deterministic-llm-pr-reviewer"
+    },
+    {
+      "update_date": "Senin, 28 Desember 2026 (19.05 WIB)",
+      "idea_title": "Proactive-Agent Action Guard & Approval Hook",
+      "repo_name": "proactive-agent-action-guard",
+      "url": "https://github.com/nazaa-arch/proactive-agent-action-guard"
+    },
+    {
+      "update_date": "Senin, 28 Desember 2026 (19.05 WIB)",
+      "idea_title": "Robotics AI Data Collection & Quality QA Console",
+      "repo_name": "robotics-ai-data-qa-console",
+      "url": "https://github.com/nazaa-arch/robotics-ai-data-qa-console"
+    },
+    {
+      "update_date": "Senin, 28 Desember 2026 (19.05 WIB)",
+      "idea_title": "Agent-to-Agent (A2A) Micro-Commerce Sandbox",
+      "repo_name": "a2a-micro-commerce-sandbox",
+      "url": "https://github.com/nazaa-arch/a2a-micro-commerce-sandbox"
     }
   ]
 }

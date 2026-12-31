@@ -7,7 +7,10 @@ import re
 import subprocess
 import sys
 import tempfile
+import time
 from typing import Any, Dict, List, Set
+from urllib.error import HTTPError, URLError
+from urllib.request import Request, urlopen
 
 from src.gdocs_parser import fetch_google_doc_markdown, parse_latest_ideas
 
@@ -24,15 +27,69 @@ def save_tracker(data: Dict[str, Any]) -> None:
     TRACKER_PATH.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
 
 
-def list_existing_github_repos(owner: str) -> Set[str]:
-    proc = subprocess.run(
-        ["gh", "repo", "list", owner, "--limit", "200", "--json", "name"],
-        capture_output=True,
-        text=True,
-        check=True,
+def _list_repos_via_rest_api(owner: str, use_token: bool = True) -> Set[str]:
+    repos: Set[str] = set()
+    token = os.environ.get("GH_TOKEN", "").strip() if use_token else ""
+    headers = {
+        "User-Agent": "gdocs-to-github-cloud-bot/1.1",
+        "Accept": "application/vnd.github+json",
+    }
+    if token:
+        headers["Authorization"] = f"Bearer {token}"
+
+    for page in range(1, 11):
+        url = f"https://api.github.com/users/{owner}/repos?per_page=100&page={page}"
+        req = Request(url, headers=headers)
+        with urlopen(req, timeout=30) as resp:
+            items = json.loads(resp.read().decode("utf-8") or "[]")
+        if not items:
+            break
+        for item in items:
+            if isinstance(item, dict) and item.get("name"):
+                repos.add(str(item["name"]).lower())
+        if len(items) < 100:
+            break
+    return repos
+
+
+def list_existing_github_repos(owner: str, retries: int = 3) -> Set[str]:
+    """List existing repos via `gh` CLI with stderr diagnostics and REST API fallback."""
+    last_err = ""
+    for attempt in range(1, max(1, retries) + 1):
+        try:
+            proc = subprocess.run(
+                ["gh", "repo", "list", owner, "--limit", "300", "--json", "name"],
+                capture_output=True,
+                text=True,
+                check=False,
+            )
+            if proc.returncode == 0:
+                items = json.loads(proc.stdout or "[]")
+                return {item["name"].lower() for item in items}
+            last_err = (proc.stderr or proc.stdout or f"exit {proc.returncode}").strip()
+            print(f"[WARN] gh repo list attempt {attempt}/{retries} failed: {last_err}")
+        except (OSError, json.JSONDecodeError) as exc:
+            last_err = str(exc)
+            print(f"[WARN] gh repo list attempt {attempt}/{retries} raised: {exc}")
+        if attempt < retries:
+            time.sleep(2.0 * attempt)
+
+    print(
+        f"[WARN] Falling back to GitHub REST API after gh repo list failures ({last_err}). "
+        "Verify GH_PAT secret is valid and not expired if repo creation fails."
     )
-    items = json.loads(proc.stdout or "[]")
-    return {item["name"].lower() for item in items}
+    try:
+        return _list_repos_via_rest_api(owner, use_token=True)
+    except HTTPError as exc:
+        if exc.code == 401:
+            print(
+                "[WARN] GH_TOKEN returned HTTP 401 (invalid or expired GH_PAT). "
+                "Retrying unauthenticated public repo listing."
+            )
+            return _list_repos_via_rest_api(owner, use_token=False)
+        raise
+    except (URLError, TimeoutError, OSError) as exc:
+        raise RuntimeError(f"Failed to list repos for {owner} via gh CLI and REST API: {exc}") from exc
 
 
 def sanitize_repo_name(name: str) -> str:
@@ -95,9 +152,14 @@ def publish_repo(owner: str, repo_name: str, description: str, files: List[Dict[
             cwd=repo_dir,
             capture_output=True,
             text=True,
-            check=True,
+            check=False,
         )
-        print(create_proc.stdout.strip())
+        if create_proc.stdout.strip():
+            print(create_proc.stdout.strip())
+        if create_proc.returncode != 0:
+            err_msg = (create_proc.stderr or create_proc.stdout or f"exit {create_proc.returncode}").strip()
+            print(f"[ERROR] gh repo create failed for {owner}/{repo_name}: {err_msg}", file=sys.stderr)
+            raise RuntimeError(f"gh repo create failed: {err_msg}")
         return f"https://github.com/{owner}/{repo_name}"
 
 
